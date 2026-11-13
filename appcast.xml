@@ -5,5 +5,16 @@
     <link>https://claudster.dev/appcast.xml</link>
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
+    <item>
+      <title>Claudster 1.5.7</title>
+      <pubDate>Fri, 13 Nov 2026 18:38:13 GMT</pubDate>
+      <sparkle:version>202611131336</sparkle:version>
+      <sparkle:shortVersionString>1.5.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v1.5.7</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 1.5.7</h3><ul><li>Claudster now updates itself</li><li>A new welcome guide</li><li>Screen recordings can include your voice and clicks, with notes for Claude</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v1.5.7/Claudster-1.5.7.dmg" type="application/octet-stream"
+        sparkle:edSignature="Tktny0yKnrsWEjVF1+TajQVcirWbZ/mH7+nXar/2ZNDXL+jizwtjd5GLR/HiNF53Uv6ioC4STYeByKdhmGPrAw==" length="12234708"/>
+    </item>
   </channel>
 </rss>
