@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 1.5.12</title>
+      <pubDate>Sat, 14 Nov 2026 06:44:55 GMT</pubDate>
+      <sparkle:version>202611140143</sparkle:version>
+      <sparkle:shortVersionString>1.5.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v1.5.12</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 1.5.12</h3><ul><li>Blur anything private in a sketch before it&#x27;s sent</li><li>Mark up an attached image or PDF</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v1.5.12/Claudster-1.5.12.dmg" type="application/octet-stream"
+        sparkle:edSignature="mZq/U6tdyZd8bg0ocrBQGRVJVw3uW8spy48AyEF54TNWNUZil2nj9ER1Zv4TFN7v2A12A7mdom9ObDbL0+Z4DQ==" length="12843570"/>
+    </item>
+    <item>
       <title>Claudster 1.5.11</title>
       <pubDate>Sat, 14 Nov 2026 05:48:12 GMT</pubDate>
       <sparkle:version>202611140047</sparkle:version>
