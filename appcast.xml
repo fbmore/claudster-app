@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 1.5.11</title>
+      <pubDate>Sat, 14 Nov 2026 05:48:12 GMT</pubDate>
+      <sparkle:version>202611140047</sparkle:version>
+      <sparkle:shortVersionString>1.5.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v1.5.11</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 1.5.11</h3><ul><li>Sketch over the screen with a see-through sheet</li><li>Pick an element in the site preview and send it to the project&#x27;s card</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v1.5.11/Claudster-1.5.11.dmg" type="application/octet-stream"
+        sparkle:edSignature="qpx1/vtlZZPv8XjrX1vun5Gdftyug9cTOPw2dQsFi1B+/xyIJFENlZAf1WhgS06SAQ7TdLZQ6419X0Lcx3ijCw==" length="12765881"/>
+    </item>
+    <item>
       <title>Claudster 1.5.10</title>
       <pubDate>Sat, 14 Nov 2026 05:12:02 GMT</pubDate>
       <sparkle:version>202611140010</sparkle:version>
