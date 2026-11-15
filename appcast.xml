@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 1.5.13</title>
+      <pubDate>Sun, 15 Nov 2026 16:01:08 GMT</pubDate>
+      <sparkle:version>202611151059</sparkle:version>
+      <sparkle:shortVersionString>1.5.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v1.5.13</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 1.5.13</h3><ul><li>Reach your Mac from your iPhone away from home, end-to-end encrypted</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v1.5.13/Claudster-1.5.13.dmg" type="application/octet-stream"
+        sparkle:edSignature="WYcY/pJiTvH7Avn6IcUpkBFcaqXdykiSJninq3g1AGgpNJ378O6YOP/bq0bgD3+1aztA8X/d1UfBaKSJL9XKDA==" length="13138502"/>
+    </item>
+    <item>
       <title>Claudster 1.5.12</title>
       <pubDate>Sat, 14 Nov 2026 06:44:55 GMT</pubDate>
       <sparkle:version>202611140143</sparkle:version>
