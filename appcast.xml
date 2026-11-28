@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.0</title>
+      <pubDate>Sat, 28 Nov 2026 15:57:52 GMT</pubDate>
+      <sparkle:version>202611281055</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.0</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.0</h3><ul><li>Local images as an alpha: a switch in Settings, off by default</li><li>Claudster Images: a project for making pictures outside any project</li><li>Local images through the chat box: sessions make and edit pictures</li><li>Ignore the Claudster Local build folder</li><li>Labs: a local image engine Claudster installs and updates itself</li><li>Local models: Codex on LM Studio, and mlx_lm.chat windows as cards</li><li>iPhone build 45, version 1.1 (Claudster Pro)</li><li>Claudster Pro on iPhone: remote access through the relay</li><li>Licence: proprietary, per the Terms of Use (drop MIT)</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.0/Claudster-2.0.0.dmg" type="application/octet-stream"
+        sparkle:edSignature="AwjHsoxQrisUrg1Isv6J/ur7rNfanVlo3gl9FvHjjeOR3Vc5VzXGDZmIlWHbvI9QK24yKjxHfO3sGJd2Cpw7Dg==" length="14966258"/>
+    </item>
+    <item>
       <title>Claudster 1.5.29</title>
       <pubDate>Fri, 27 Nov 2026 04:16:09 GMT</pubDate>
       <sparkle:version>202611262314</sparkle:version>
