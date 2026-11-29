@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.2</title>
+      <pubDate>Sun, 29 Nov 2026 22:30:52 GMT</pubDate>
+      <sparkle:version>202611291728</sparkle:version>
+      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.2</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.2</h3><ul><li>One app: remove the Claudster Local test build</li><li>Watch Terminal: the window takes the phone&#x27;s shape while watched</li><li>iPhone screenshot viewer: Mark Up, Add to Reply, Send to Session, Share</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.2/Claudster-2.0.2.dmg" type="application/octet-stream"
+        sparkle:edSignature="VqpK99XhvsIx0o1pFjGlLcuvNmVLb08DCuI4NDazMsxrs3RLoABr/2OHhU+hxjGj4fHdDbRRCENXY5wrN4xNAQ==" length="15452798"/>
+    </item>
+    <item>
       <title>Claudster 2.0.1</title>
       <pubDate>Sat, 28 Nov 2026 16:28:35 GMT</pubDate>
       <sparkle:version>202611281127</sparkle:version>
