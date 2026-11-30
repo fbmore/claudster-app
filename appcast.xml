@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.4</title>
+      <pubDate>Mon, 30 Nov 2026 02:56:40 GMT</pubDate>
+      <sparkle:version>202611292155</sparkle:version>
+      <sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.4</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.4</h3><ul><li>History for each card: its prompts and pictures, and prompts saved for every project</li><li>Dictate into the filter; ⌘D, ⌘S, ⌘O, ⌘E while typing</li><li>⌘[ ⌘] step through projects, ⌘A shows all, ⌘⌥1–4 show one state</li><li>Crop and mark up any screenshot or pasted image, into the card&#x27;s message</li><li>⌘N starts a new session; holding ⌘ shows the keys</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.4/Claudster-2.0.4.dmg" type="application/octet-stream"
+        sparkle:edSignature="yoICalkIvZQjbstdNaZc3SyPiHvFB1/magXi2/eQLhoCuGJrut1+mfg1TqKACGilH2yeHnW6WYfc0SAW42RzCw==" length="15721158"/>
+    </item>
+    <item>
       <title>Claudster 2.0.3</title>
       <pubDate>Mon, 30 Nov 2026 02:28:32 GMT</pubDate>
       <sparkle:version>202611292126</sparkle:version>
