@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.3</title>
+      <pubDate>Mon, 30 Nov 2026 02:28:32 GMT</pubDate>
+      <sparkle:version>202611292126</sparkle:version>
+      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.3</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.3</h3><ul><li>Reply to Claude&#x27;s question from your iPhone</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.3/Claudster-2.0.3.dmg" type="application/octet-stream"
+        sparkle:edSignature="FrPflz1ue9Z5qY8tfbFjfyGmBfNPZUha1w6ZJWjbZVLNv2bfGYx4YcF901TMRXiCmiFL3MZ6qHwWpHAwmpjRAA==" length="15455394"/>
+    </item>
+    <item>
       <title>Claudster 2.0.2</title>
       <pubDate>Sun, 29 Nov 2026 22:30:52 GMT</pubDate>
       <sparkle:version>202611291728</sparkle:version>
