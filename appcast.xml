@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.6</title>
+      <pubDate>Mon, 30 Nov 2026 21:58:52 GMT</pubDate>
+      <sparkle:version>202611301657</sparkle:version>
+      <sparkle:shortVersionString>2.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.6</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.6</h3><ul><li>iPhone build 49</li><li>Approve or deny a permission prompt from its card, with the command shown</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.6/Claudster-2.0.6.dmg" type="application/octet-stream"
+        sparkle:edSignature="ECAKXWSoJ+wxnqpseCbP7TnjNx7lXj6wmVAOhELTgxUZ+v6Rt1LHj9XcXma10lu4DEE7Rbj6ehVARqx/Q2vWAw==" length="15872472"/>
+    </item>
+    <item>
       <title>Claudster 2.0.5</title>
       <pubDate>Mon, 30 Nov 2026 10:54:54 GMT</pubDate>
       <sparkle:version>202611300553</sparkle:version>
