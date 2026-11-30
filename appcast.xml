@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.7</title>
+      <pubDate>Mon, 30 Nov 2026 22:34:36 GMT</pubDate>
+      <sparkle:version>202611301732</sparkle:version>
+      <sparkle:shortVersionString>2.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.7</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.7</h3><ul><li>Settings › Local: code, chat and pictures with models on this Mac</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.7/Claudster-2.0.7.dmg" type="application/octet-stream"
+        sparkle:edSignature="p7QmH0k0GSH/bQCBAlJuBU9USOrh+1Q5s43UXaYS+yl+lir9YcjF6Q8htk69zWDZIjhqrJWK8R/fkkfA0Wj0Cg==" length="16418230"/>
+    </item>
+    <item>
       <title>Claudster 2.0.6</title>
       <pubDate>Mon, 30 Nov 2026 21:58:52 GMT</pubDate>
       <sparkle:version>202611301657</sparkle:version>
