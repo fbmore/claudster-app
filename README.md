@@ -5,7 +5,7 @@ Claude Code sessions are working, which are done, and which are waiting on you, 
 on your phone.
 
 - Website: https://claudster.dev/
-- Download: [Releases](https://github.com/fbmore/claudster-app/releases)
+- Download: [Claudster.dmg](https://github.com/fbmore/claudster-app/releases/latest/download/Claudster.dmg) · [Releases and notes](https://github.com/fbmore/claudster-app/releases)
 
 This repository hosts the website and the release downloads. The app's source code is not
 public.
