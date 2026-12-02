@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.10</title>
+      <pubDate>Wed, 02 Dec 2026 00:38:04 GMT</pubDate>
+      <sparkle:version>202612011936</sparkle:version>
+      <sparkle:shortVersionString>2.0.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.10</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.10</h3><ul><li>Click or tap the dictated words to stop and edit them, caret where you clicked</li><li>Claudster&#x27;s Terminal windows open at one modest size, not the whole screen</li><li>The dormant sweep crackles as it burns, on the dashboard&#x27;s screen above everything</li><li>Local chat is off until turned on in Settings › Local › Chat</li><li>Closing dormant sessions burns them away: windows on the Mac, rows on the iPhone</li><li>The card you&#x27;re typing or dictating into stays put while others reorder</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.10/Claudster-2.0.10.dmg" type="application/octet-stream"
+        sparkle:edSignature="7FNi5cd70/Gi3W+9zbIICFkm+P+r3g2/ABt+wBlAsUQewymAZUcOGalc1HWwIYMCLurCeBI/Hwmx40YibyCJDA==" length="16696617"/>
+    </item>
+    <item>
       <title>Claudster 2.0.9</title>
       <pubDate>Tue, 01 Dec 2026 15:32:16 GMT</pubDate>
       <sparkle:version>202612011029</sparkle:version>
