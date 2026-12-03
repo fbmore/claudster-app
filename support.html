@@ -37,7 +37,7 @@
     <h2 id="install">Installing</h2>
     <ol>
       <li><a href="https://github.com/fbmore/claudster-app/releases/latest/download/Claudster.dmg">Download Claudster.dmg</a>, drag Claudster to Applications and open it. It needs macOS 14 or later, on Apple silicon or Intel.</li>
-      <li>The welcome guide opens after the splash. Its first step, <strong>Install</strong>, connects Claude Code. You can also do it any time in <strong>Settings › Claude Code › Install</strong>.</li>
+      <li>The welcome guide opens after the splash. Its first step, <strong>Install</strong>, connects Claude Code. You can also do it any time in <strong>Settings › Agents › Install</strong>.</li>
       <li>Claudster lives in the menu bar. Its mascot sleeps while everything is done and wakes when a session is busy or needs you; a dot beside it shows the most urgent state across your projects.</li>
     </ol>
 
@@ -45,12 +45,12 @@
     <ul>
       <li>Claudster looks for Git repositories up to two levels inside the folders in <strong>Settings › Folders</strong> (by default <code>~/Developer</code>). Add the folder that holds your projects.</li>
       <li>A card appears once a Claude Code or Codex session in that project has reported. Sessions already running start reporting after you install, with no restart needed.</li>
-      <li>Check that <strong>Settings › Claude Code</strong> says <em>Installed</em> and shows all hooks. If you moved the app, choose <strong>Repair Hooks</strong> in the menu.</li>
+      <li>Check that <strong>Settings › Agents</strong> says <em>Installed</em> and shows all hooks. If you moved the app, choose <strong>Repair Hooks</strong> in the menu.</li>
     </ul>
 
     <h2>Clicking a project doesn't bring its terminal forward</h2>
     <ul>
-      <li>macOS needs to let Claudster control your terminal. Click <strong>Grant Automation Permission…</strong> in Settings › Claude Code and allow it, or turn it on in <strong>System Settings › Privacy &amp; Security › Automation › Claudster</strong>.</li>
+      <li>macOS needs to let Claudster control your terminal. Click <strong>Grant Automation Permission…</strong> in Settings › Agents and allow it, or turn it on in <strong>System Settings › Privacy &amp; Security › Automation › Claudster</strong>.</li>
       <li>Focus works with Terminal, iTerm and tmux.</li>
     </ul>
 
@@ -72,7 +72,7 @@
     </ul>
 
     <h2 id="codex">Codex sessions</h2>
-    <p>Claudster shows OpenAI's Codex CLI sessions on the same board. In <strong>Settings › Claude Code</strong>, under <em>Codex</em>, click <strong>Install</strong>: the hooks go in <code>~/.codex/hooks.json</code> beside your own, and the status skill in <code>~/.agents/skills/</code>. Codex asks you to trust new hooks once: type <code>/hooks</code> in a Codex session. It needs a Codex CLI version with hooks, and a <code>~/.codex</code> folder, which Codex makes the first time it runs.</p>
+    <p>Claudster shows OpenAI's Codex CLI sessions on the same board. In <strong>Settings › Agents</strong>, under <em>Codex</em>, click <strong>Install</strong>: the hooks go in <code>~/.codex/hooks.json</code> beside your own, and the status skill in <code>~/.agents/skills/</code>. Codex asks you to trust new hooks once: type <code>/hooks</code> in a Codex session. It needs a Codex CLI version with hooks, and a <code>~/.codex</code> folder, which Codex makes the first time it runs.</p>
 
     <h2>Notifications</h2>
     <p>Claudster notifies you when a session starts waiting on you or fails. Change how they appear in <strong>System Settings › Notifications › Claudster</strong>.</p>
@@ -81,7 +81,7 @@
     <p>Type a task on a card and choose <strong>Queue</strong>: the session receives it at its next turn. <strong>Send now</strong> wakes an idle session by typing one fixed line into its terminal. It never types into a session that is waiting on a question, so it can't answer a prompt for you.</p>
     <p>A queued task stays editable until the session picks it up: click it on the card to change the text or its attachments. A task can be up to 20,000 characters.</p>
     <p>Attach screenshots, images, PDFs, videos or any other file, up to 100 MB a file and 150 MB a task. A video shows its first frame on the card and plays when you click it.</p>
-    <p>The <strong>+</strong> after the project tabs starts a new session in any project: Claude Code, or Codex if you choose it under <em>New sessions run</em> in Settings › Claude Code.</p>
+    <p>The <strong>+</strong> after the project tabs starts a new session in any project: Claude Code, or Codex if you choose it under <em>New sessions run</em> in Settings › Agents.</p>
 
     <h2 id="slash">Slash commands</h2>
     <p>Type <strong>/</strong> at the start of a reply box, on the dashboard or in the iPhone or iPad app, to see the session's commands: the agent's own (such as <code>/compact</code>), your commands and skills, the project's, and installed plugins'. The agent's own commands are typed straight into its terminal; the rest are queued like any task. If the list can't load (the Mac is out of reach, or the session's folder can't be read), the box says why and tries again.</p>
@@ -122,12 +122,12 @@
     </ul>
 
     <h2>Terminal tab labels and folder icons</h2>
-    <p>Both are optional, in <strong>Settings › Claude Code</strong>. <em>Label Terminal tabs</em> titles each Terminal tab with its state and project. Settings shows how to shorten Terminal's own tab titles so the label fits. <em>Put each project's icon on its folder</em> gives project folders their app icon in Finder and in Terminal's title bar.</p>
+    <p>Both are optional, in <strong>Settings › Terminal</strong>. <em>Label Terminal tabs</em> titles each Terminal tab with its state and project. Settings shows how to shorten Terminal's own tab titles so the label fits. <em>Put each project's icon on its folder</em> gives project folders their app icon in Finder and in Terminal's title bar.</p>
 
     <h2 id="uninstall">Uninstalling completely</h2>
     <ol>
       <li>In Settings, turn off <em>Put each project's icon on its folder</em>, <em>Label Terminal tabs</em> and <em>Open Claudster at login</em>.</li>
-      <li>In <strong>Settings › Claude Code</strong>, click <strong>Remove</strong> to take Claudster's hooks and skill out of Claude Code, and the same for Codex if you installed it there.</li>
+      <li>In <strong>Settings › Agents</strong>, click <strong>Remove</strong> to take Claudster's hooks and skill out of Claude Code, and the same for Codex if you installed it there.</li>
       <li>Quit Claudster and move it to the Trash.</li>
       <li>Delete <code>~/Library/Application Support/Claudster</code> and <code>~/Library/Caches/Claudster</code>.</li>
       <li>Optionally, delete the <code>.claude/status.json</code>, <code>events.jsonl</code>, <code>queue.json</code> and <code>screenshots/</code> files in your projects, and the Claudster lines in <code>~/.config/git/ignore</code>.</li>
