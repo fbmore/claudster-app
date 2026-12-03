@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.18</title>
+      <pubDate>Thu, 03 Dec 2026 22:01:49 GMT</pubDate>
+      <sparkle:version>202612031659</sparkle:version>
+      <sparkle:shortVersionString>2.0.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.18</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.18</h3><ul><li>Sparkle update windows float over other apps; Terminal scripts skip broken windows; card ordering</li><li>Dashboard steps aside during card captures and comes back; dictation can be put away</li><li>Queued items: Send to new session (dashboard and iPhone)</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.18/Claudster-2.0.18.zip" type="application/octet-stream"
+        sparkle:edSignature="Ka9AKwR7erkhurpp61/+anp06vrN8KawJgWj7DIWk16WoVSuiV6roxHfEbuY3Un3gHoPQx/cbxv74Xs7tOpCAg==" length="15000465"/>
+    </item>
+    <item>
       <title>Claudster 2.0.17</title>
       <pubDate>Thu, 03 Dec 2026 19:49:16 GMT</pubDate>
       <sparkle:version>202612031444</sparkle:version>
