@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.21</title>
+      <pubDate>Fri, 04 Dec 2026 18:16:01 GMT</pubDate>
+      <sparkle:version>202612041313</sparkle:version>
+      <sparkle:shortVersionString>2.0.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.21</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.21</h3><ul><li>Send Now offers a new session when the terminal can&#x27;t be reached, and can remember your choice</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.21/Claudster-2.0.21.zip" type="application/octet-stream"
+        sparkle:edSignature="IwqX425X7NzORrl3qA+9F6lpv88L373h17xU5/YxF5DGfwprCEt1WkODSj0ie4PB6JZ6GG+nmFKGaptkkZSNBA==" length="15159055"/>
+    </item>
+    <item>
       <title>Claudster 2.0.20</title>
       <pubDate>Fri, 04 Dec 2026 16:38:10 GMT</pubDate>
       <sparkle:version>202612041135</sparkle:version>
