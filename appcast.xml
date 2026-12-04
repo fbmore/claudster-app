@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.20</title>
+      <pubDate>Fri, 04 Dec 2026 16:38:10 GMT</pubDate>
+      <sparkle:version>202612041135</sparkle:version>
+      <sparkle:shortVersionString>2.0.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.20</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.20</h3><ul><li>Cards answer Claude&#x27;s multiple-choice questions; plain prompts get an Answer in Terminal button</li><li>Cards offer Claude Code&#x27;s suggested next prompt; Ask all lists the toggled projects first</li><li>Cards keep an agent&#x27;s question when the follow-up permission notification arrives</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.20/Claudster-2.0.20.zip" type="application/octet-stream"
+        sparkle:edSignature="6ak3nCOGsByt9J08GA8qBaY8ilx7AOHGCrXF9OB0AkElyD50TlYjP2Z6mXsIUGWP/o1+Shh4n6LK3OldkgyHDA==" length="15130803"/>
+    </item>
+    <item>
       <title>Claudster 2.0.19</title>
       <pubDate>Thu, 03 Dec 2026 22:19:48 GMT</pubDate>
       <sparkle:version>202612031716</sparkle:version>
