@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.25</title>
+      <pubDate>Mon, 07 Dec 2026 19:01:10 GMT</pubDate>
+      <sparkle:version>202612071359</sparkle:version>
+      <sparkle:shortVersionString>2.0.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.25</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.25</h3><ul><li>Nothing behind an open session can be clicked by mistake</li><li>Closing a card while dictating to it no longer leaves the board dimmed</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.25/Claudster-2.0.25.zip" type="application/octet-stream"
+        sparkle:edSignature="FiakNsVnLeLyNr+0WxDBLvA2tYsp4jogCyEMSOWamw6UoBrqGcYb3A9xz47nfi/xDkcpyCAhEI+7nRYquhwrAQ==" length="15319341"/>
+    </item>
+    <item>
       <title>Claudster 2.0.24</title>
       <pubDate>Mon, 07 Dec 2026 17:45:16 GMT</pubDate>
       <sparkle:version>202612071243</sparkle:version>
