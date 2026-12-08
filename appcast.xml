@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.26</title>
+      <pubDate>Tue, 08 Dec 2026 11:12:34 GMT</pubDate>
+      <sparkle:version>202612080609</sparkle:version>
+      <sparkle:shortVersionString>2.0.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.26</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.26</h3><ul><li>Shortcut hints fade on their own</li><li>No more Look Up box popping up over the dashboard</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.26/Claudster-2.0.26.zip" type="application/octet-stream"
+        sparkle:edSignature="SzOZfAKunmHR3iZ7Ir2sRpcWACWieztKnTZ6CC/Q6lRjOnSOQW49dHer1HLNjaaCG5j9KiWw7jfhUjphpGUfDA==" length="15321290"/>
+    </item>
+    <item>
       <title>Claudster 2.0.25</title>
       <pubDate>Mon, 07 Dec 2026 19:01:10 GMT</pubDate>
       <sparkle:version>202612071359</sparkle:version>
