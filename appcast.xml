@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.27</title>
+      <pubDate>Wed, 09 Dec 2026 01:39:27 GMT</pubDate>
+      <sparkle:version>202612082037</sparkle:version>
+      <sparkle:shortVersionString>2.0.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.27</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.27</h3><ul><li>A question Claude asks while permissions are bypassed shows its choices on the card</li><li>Works with the iPhone app keeping what you queue while your Mac is out of reach</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.27/Claudster-2.0.27.zip" type="application/octet-stream"
+        sparkle:edSignature="C5Eld7WXmmmzvgxjtGWseRmNzHd5/lRoFERRABlNCSqJqBzazhbBFxJVA6syJa789D2W86C317E/fRiZBGKxAQ==" length="15332433"/>
+    </item>
+    <item>
       <title>Claudster 2.0.26</title>
       <pubDate>Tue, 08 Dec 2026 11:12:34 GMT</pubDate>
       <sparkle:version>202612080609</sparkle:version>
