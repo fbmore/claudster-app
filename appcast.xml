@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.28</title>
+      <pubDate>Wed, 09 Dec 2026 02:40:58 GMT</pubDate>
+      <sparkle:version>202612082138</sparkle:version>
+      <sparkle:shortVersionString>2.0.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.28</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.28</h3><ul><li>Claudster no longer suggests processing a queue that is empty</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.28/Claudster-2.0.28.zip" type="application/octet-stream"
+        sparkle:edSignature="AgwL/Hdxw84JWG7D9fTPEkt2cnlgZwAEOcFE6uavSD5FPHwiaHifvqn5O8ZbxuPkcXYv2HE98MsYNE5dvy1YCA==" length="15332872"/>
+    </item>
+    <item>
       <title>Claudster 2.0.27</title>
       <pubDate>Wed, 09 Dec 2026 01:39:27 GMT</pubDate>
       <sparkle:version>202612082037</sparkle:version>
