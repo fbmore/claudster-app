@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.30</title>
+      <pubDate>Fri, 11 Dec 2026 20:44:57 GMT</pubDate>
+      <sparkle:version>202612111540</sparkle:version>
+      <sparkle:shortVersionString>2.0.30</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.30</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.30</h3><ul><li>Switching the dashboard to the list view makes the window narrow and moves it to the top right corner of the screen</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.30/Claudster-2.0.30.zip" type="application/octet-stream"
+        sparkle:edSignature="Y7mjGoOu5ysOu7f8gAbxRdGAz6aPKoMavPy8BJbklQOZ0k8AfZXtKDt/7NSFeDjY0iXb7IphRbVYB26aGOJvDA==" length="15346540"/>
+    </item>
+    <item>
       <title>Claudster 2.0.29</title>
       <pubDate>Fri, 11 Dec 2026 14:04:38 GMT</pubDate>
       <sparkle:version>202612110901</sparkle:version>
