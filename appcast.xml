@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.31</title>
+      <pubDate>Sat, 12 Dec 2026 16:41:06 GMT</pubDate>
+      <sparkle:version>202612121139</sparkle:version>
+      <sparkle:shortVersionString>2.0.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.31</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.31</h3><ul><li>When Claude ends with a simple yes-or-no question, answer it with Yes or No right on the card. Open in Terminal is still there when you want to say more</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.31/Claudster-2.0.31.zip" type="application/octet-stream"
+        sparkle:edSignature="RpowfGJyL/gmsg2Hw84AhbSwS6BadPT+uRgsv/bWoGSP3DsX54rxxOPDFRNkZibgoe1x9xcho4Gk+v6N1KedAA==" length="15387267"/>
+    </item>
+    <item>
       <title>Claudster 2.0.30</title>
       <pubDate>Fri, 11 Dec 2026 20:44:57 GMT</pubDate>
       <sparkle:version>202612111540</sparkle:version>
