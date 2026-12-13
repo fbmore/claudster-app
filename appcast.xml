@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.35</title>
+      <pubDate>Sun, 13 Dec 2026 21:00:09 GMT</pubDate>
+      <sparkle:version>202612131556</sparkle:version>
+      <sparkle:shortVersionString>2.0.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.35</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.35</h3><ul><li>New versions now bring Claude&#x27;s instructions up to date by themselves, so what&#x27;s new here, such as showing choices as pictures, works right after updating</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.35/Claudster-2.0.35.zip" type="application/octet-stream"
+        sparkle:edSignature="puP22Dhe/lyc8yLOHjXF4K+JzzEK+oVx+AXaWH+DiDnp5XqaEvRA17UXKnwQnAeX6aJjW4JEcpoUf/DGRD5YBQ==" length="15655728"/>
+    </item>
+    <item>
       <title>Claudster 2.0.34</title>
       <pubDate>Sun, 13 Dec 2026 20:47:16 GMT</pubDate>
       <sparkle:version>202612131543</sparkle:version>
