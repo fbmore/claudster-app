@@ -29,7 +29,7 @@
   <div class="wrap">
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated December 3, 2026</p>
+    <p class="updated">Last updated December 13, 2026</p>
     <p class="lead">Claudster runs on your Mac and, if you use it, on your iPhone or iPad, which talks only to your own Mac. It has no account and no analytics. Away from home the iPhone or iPad reaches your Mac through Claudster's relay, end-to-end encrypted, so the relay can't read what passes through it. Nothing it handles is sent to us, ever. The one record kept about you is a Claudster Pro purchase, if you make one, held by RevenueCat under an anonymous identifier.</p>
 
     <div class="summary">
@@ -37,7 +37,7 @@
       <ul>
         <li>We (FRANCESCO BERTOCCI, LLC) collect no telemetry, crash reports or usage statistics, and nothing from your sessions. The Mac app checks this website for updates, which sends nothing about you.</li>
         <li>If you buy Claudster Pro in the iPhone or iPad app, RevenueCat keeps the purchase record under a random identifier, so Pro works and can be restored. No name, email or payment details.</li>
-        <li>Everything Claudster reads and writes stays on your Mac, in your own project folders, and on your iPhone or iPad if you use the app. Local models you choose to set up in Settings › Local are downloaded from their makers, described below.</li>
+        <li>Everything Claudster reads and writes stays on your Mac, in your own project folders, and on your iPhone or iPad if you use the app, with one exception: if you use Talk, your Mac asks Claude through your own Claude Code (see <a href="#talk">Talk</a>). Local models you choose to set up in Settings › Local are downloaded from their makers, described below.</li>
         <li>The dashboard is served by your Mac to your own devices. Other devices need your private link to read it.</li>
       </ul>
     </div>
@@ -46,7 +46,7 @@
     <p>To show what each Claude Code or Codex session is doing, Claudster reads files that are already on your Mac:</p>
     <ul>
       <li>The status files its helper writes in each project, at <code>.claude/status.json</code>.</li>
-      <li>Claude Code's local session transcripts in <code>~/.claude/projects/</code>, for the recap Claude Code writes and for images in the session (ones you pasted, and screenshots a tool returned), so a card can show them.</li>
+      <li>Claude Code's local session transcripts in <code>~/.claude/projects/</code>, for the recap Claude Code writes, for the session's title and the first line it writes about a new task, for your past prompts in History, and for images in the session (ones you pasted, and screenshots a tool returned), so a card can show them. If you use Talk, also for your last few prompts and the latest reply in each Claude Code session.</li>
       <li>Claude Code's local image cache in <code>~/.claude/image-cache/</code>.</li>
       <li>The names and one-line descriptions of your slash commands and skills, to suggest them when you type <strong>/</strong> in a reply box: your own in <code>~/.claude/commands/</code> and <code>~/.claude/skills/</code>, the project's in its <code>.claude/</code> folder, installed plugins' (listed in <code>~/.claude/plugins/installed_plugins.json</code>), and Codex's prompts in <code>~/.codex/prompts/</code>. It reads nothing else from these files.</li>
       <li>Files in your project folders that describe how a project looks (app icons, favicons, asset catalogs, CSS colors and web manifests), to give each card its icon and color.</li>
@@ -58,7 +58,7 @@
       <li><strong>Settings</strong>, including your dashboard's access key, in <code>~/Library/Application Support/Claudster/</code>.</li>
       <li><strong>Per-project status</strong>, in each project's <code>.claude/</code> folder:
         <ul>
-          <li><code>status.json</code>: the session's state, a short headline and summary, the beginning of your latest prompt (up to 200 characters), Claude's latest reply (up to 600 characters), the command or file awaiting your approval, the branch, and terminal details (terminal app, window identifiers, process ID and your Mac's network name).</li>
+          <li><code>status.json</code>: the session's state, a short headline and summary, your latest prompt or queued task (up to 2,000 characters), Claude's latest reply (up to 12,000 characters), the command or file awaiting your approval, the branch, and terminal details (terminal app, window identifiers, process ID and your Mac's network name).</li>
           <li><code>events.jsonl</code>: a short history, at most 200 entries.</li>
           <li><code>queue.json</code>: tasks you queue from the dashboard.</li>
           <li><code>screenshots/</code>: screenshots attached to the card, at most 40 per project.</li>
@@ -84,9 +84,10 @@
     <p><strong>Finding your Mac through your Keychain.</strong> So your own iPhones and iPads can connect without scanning a QR code, even away from home, the Mac app saves one item in your Keychain, which syncs to your devices through iCloud Keychain: your Mac's name, its network address and port, its private access key and its relay identifier. iCloud Keychain is end-to-end encrypted by Apple: only devices signed in to your Apple Account can read it, not Apple and not us, and only Claudster's own apps can open this item. We never receive it. Turn it off in the Mac app's Settings › <strong>Share this Mac with my iPhones through Keychain</strong>, which deletes the item from all your devices.</p>
     <ul>
       <li><strong>What it keeps on the phone:</strong> the access key, in the device's Keychain on this device only (the phone itself never syncs it; see Keychain above); your Mac's network address and relay identifier; only if you choose <strong>Remember</strong> after unlocking your Mac from the phone, your Mac's login password, in the Keychain on this device only, readable only after Face ID, Touch ID or your passcode, and typed only on that Mac's lock screen; and your settings, such as alerts, haptics, text size and which sessions you follow. Session details (projects, questions, recaps, screenshots) are shown while the app is open and are not saved, with three exceptions, all kept on this device only: a reply you started but didn't send, so it is still there when you come back (kept up to 30 days, removed once sent); each project's icon, so the board draws quickly; and, for the widgets and Live Activity, a short summary of the board (project names, their states and the question a session is asking), in the device's Keychain, replaced at every update.</li>
-      <li><strong>What it sends, and only to your Mac:</strong> the tasks you type or dictate, photos you attach or paste, what you share to Claudster from other apps with the Share button (images, files, links and text, sent only when you tap Send and only to the session you pick), and changes you make to the board, such as tile order and project looks.</li>
+      <li><strong>What it sends, and only to your Mac:</strong> the tasks you type or dictate, what you say in Talk, photos you attach or paste, what you share to Claudster from other apps with the Share button (images, files, links and text, sent only when you tap Send and only to the session you pick), and changes you make to the board, such as tile order and project looks.</li>
       <li><strong>Camera</strong>, only to scan the QR code that pairs the app with your Mac. No photo is taken or kept.</li>
-      <li><strong>Microphone and Speech Recognition</strong>, only while you dictate a task. Apple's speech recognition turns your speech into text, on the device where it can and otherwise on Apple's servers, under Apple's privacy policy. Claudster keeps no audio; the text goes to your Mac like a typed task.</li>
+      <li><strong>Microphone and Speech Recognition</strong>, only while you dictate a task or Talk is listening. Apple's speech recognition turns your speech into text, on the device where it can and otherwise on Apple's servers, under Apple's privacy policy. Claudster keeps no audio; the text goes to your Mac like a typed task.</li>
+      <li id="talk"><strong>Talk</strong>, only if you use it: a conversation about your sessions, by voice. What you say goes to your Mac as text, and your Mac asks Claude for the answer through the Claude Code installed there, on your own Claude account. Each question sends Anthropic the recent conversation, what your cards say (project names, states, headlines, summaries, questions, branches and queued tasks), and your last few prompts and the latest reply in each Claude Code session. For sessions on other models, such as Codex or a local one, only the project's name and state are sent. Anthropic's terms and privacy policy apply, as they do to your other Claude Code use. Claudster does not save the conversation: it is gone when you close Talk. The answer is read aloud by iOS on your device, and a message goes to a session only after you say yes or tap Send.</li>
       <li><strong>Photos</strong>: you pick photos with the system picker, so the app sees only the ones you choose.</li>
       <li><strong>Local Network</strong>, to find and reach your Mac.</li>
       <li><strong>Face ID</strong>, only to read a Mac password you chose to remember, right before it's typed on your Mac's lock screen.</li>
@@ -110,12 +111,12 @@
       <li>The app has no analytics, advertising or tracking identifiers.</li>
       <li>No crash reports or diagnostics sent anywhere.</li>
       <li>No accounts, names, email addresses or payment details. Apple handles payments for Claudster Pro.</li>
-      <li>No copy of your prompts, code, transcripts or screenshots leaves your devices because of Claudster.</li>
+      <li>No copy of your prompts, code, transcripts or screenshots leaves your devices because of Claudster, except what <a href="#talk">Talk</a> sends to Claude when you use it.</li>
     </ul>
 
     <h2>Other services</h2>
     <ul>
-      <li><strong>Claude Code</strong> is made by Anthropic and has its own terms and privacy policy. Claudster only reads the files Claude Code keeps on your Mac and does not change what Claude Code sends to Anthropic.</li>
+      <li><strong>Claude Code</strong> is made by Anthropic and has its own terms and privacy policy. Claudster reads the files Claude Code keeps on your Mac and does not change what your sessions send to Anthropic. If you use <a href="#talk">Talk</a>, Claudster also asks Claude Code questions of its own, as described above.</li>
       <li><strong>Codex</strong> is made by OpenAI and has its own terms and privacy policy. Claudster only adds its hooks and skill and reads what they report; it does not change what Codex sends to OpenAI.</li>
       <li><strong>RevenueCat</strong> checks and restores Claudster Pro purchases in the iPhone and iPad app, as described above. <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a> applies to that record.</li>
       <li><strong>GitHub</strong> hosts this website and the downloads. GitHub's privacy statement applies to visiting it.</li>
