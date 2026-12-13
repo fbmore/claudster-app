@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.34</title>
+      <pubDate>Sun, 13 Dec 2026 20:47:16 GMT</pubDate>
+      <sparkle:version>202612131543</sparkle:version>
+      <sparkle:shortVersionString>2.0.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.34</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.34</h3><ul><li>When Claude asks how something should look, its card shows the options as pictures, A, B and C side by side. Click one to see it large, and Choose to send it as your answer</li><li>Options made as web pages also open live in the site preview, so you can click around before you decide</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.34/Claudster-2.0.34.zip" type="application/octet-stream"
+        sparkle:edSignature="gMM1PHhXspIa14sLaHNkW5IWPvfxOIyx5UuyiYUOUfaTb5NFGF36sam8u1FKiRvVq31M0V0ctdpucB3QKNi8Bw==" length="15654741"/>
+    </item>
+    <item>
       <title>Claudster 2.0.33</title>
       <pubDate>Sun, 13 Dec 2026 20:43:19 GMT</pubDate>
       <sparkle:version>202612131540</sparkle:version>
