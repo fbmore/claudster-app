@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.33</title>
+      <pubDate>Sun, 13 Dec 2026 20:43:19 GMT</pubDate>
+      <sparkle:version>202612131540</sparkle:version>
+      <sparkle:shortVersionString>2.0.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.33</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.33</h3><ul><li>Cards say what&#x27;s being worked on: your own words as soon as a queued task starts, then the session&#x27;s short version with your request kept under it, then what was done</li><li>Sessions opened from the dashboard are no longer all titled &quot;Queued items&quot;</li><li>Ready for Talk, coming to the iPhone and iPad app: ask out loud what needs you and hear the answer, from Claude Code on your Mac</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.33/Claudster-2.0.33.zip" type="application/octet-stream"
+        sparkle:edSignature="vqBgHCHFh3Jc1otMiBkuW5J2StyOLaKXzfE90J1twBCAvpQ3FXGLydAgoB6KHvUHGBXEt3HhTwMHLgpw6SuqBQ==" length="15558736"/>
+    </item>
+    <item>
       <title>Claudster 2.0.32</title>
       <pubDate>Sun, 13 Dec 2026 20:04:52 GMT</pubDate>
       <sparkle:version>202612131502</sparkle:version>
