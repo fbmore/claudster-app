@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.40</title>
+      <pubDate>Mon, 14 Dec 2026 14:27:31 GMT</pubDate>
+      <sparkle:version>202612140919</sparkle:version>
+      <sparkle:shortVersionString>2.0.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.40</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.40</h3><ul><li>Claudster quits in about a second, also when updating, however many Terminal tabs it has labelled. With dozens open it could take over a minute</li><li>Labels are no longer sometimes left behind on Terminal tabs after Claudster quits</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.40/Claudster-2.0.40.zip" type="application/octet-stream"
+        sparkle:edSignature="elbK9E0/tIwtooE2HvLM2Dqwzo/ZAneEn3txPBNpo/xC5WqQ+pZrSoZaBvSQDaMLsFuR2rzJTIfcHv4XrbMlAw==" length="15773258"/>
+    </item>
+    <item>
       <title>Claudster 2.0.39</title>
       <pubDate>Mon, 14 Dec 2026 13:32:26 GMT</pubDate>
       <sparkle:version>202612140828</sparkle:version>
