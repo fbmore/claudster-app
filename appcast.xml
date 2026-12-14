@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.37</title>
+      <pubDate>Mon, 14 Dec 2026 04:49:00 GMT</pubDate>
+      <sparkle:version>202612132345</sparkle:version>
+      <sparkle:shortVersionString>2.0.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.37</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.37</h3><ul><li>Talk can start a brand new project: say its name and what it should do, and after your yes Claudster makes its folder and starts the first session there. Before, it kept asking for a folder that didn&#x27;t exist yet</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.37/Claudster-2.0.37.zip" type="application/octet-stream"
+        sparkle:edSignature="zd0qs4Y3yTkVdaS+zuneEVLrOaG4RU/FoPkzU1w3O/Cv8qxYPvldHoOaN2EAn6oUWp5SClMAmi6WUnCW4D3mDA==" length="15756380"/>
+    </item>
+    <item>
       <title>Claudster 2.0.36</title>
       <pubDate>Mon, 14 Dec 2026 03:29:21 GMT</pubDate>
       <sparkle:version>202612132226</sparkle:version>
