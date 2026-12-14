@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.36</title>
+      <pubDate>Mon, 14 Dec 2026 03:29:21 GMT</pubDate>
+      <sparkle:version>202612132226</sparkle:version>
+      <sparkle:shortVersionString>2.0.36</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.36</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.36</h3><ul><li>Ask Talk on your iPhone or iPad to start a new session, in any of your project folders: it reads back what it heard and starts it when you say yes. Needs the next update of the iPhone and iPad app</li><li>When Claude Code asks in Terminal whether you trust a new project, Claudster now says so more reliably instead of waiting for the session to appear</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.36/Claudster-2.0.36.zip" type="application/octet-stream"
+        sparkle:edSignature="5wHSk/F2w+NGOQ/3Nvkdf4te5UoEf1kjh+oSg7Kqz+XEIMv8Tw6+3cgIvu2P6z/m88zAtvzYybGf8PBIpO1QDg==" length="15728029"/>
+    </item>
+    <item>
       <title>Claudster 2.0.35</title>
       <pubDate>Sun, 13 Dec 2026 21:00:09 GMT</pubDate>
       <sparkle:version>202612131556</sparkle:version>
