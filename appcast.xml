@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.39</title>
+      <pubDate>Mon, 14 Dec 2026 13:32:26 GMT</pubDate>
+      <sparkle:version>202612140828</sparkle:version>
+      <sparkle:shortVersionString>2.0.39</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.39</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.39</h3><ul><li>Asking several projects at once now shows it going: a live count, a progress bar and a tick beside each project as it&#x27;s sent. You can hide it and it keeps sending</li><li>If some projects can&#x27;t be reached, the reason shows beside each one, and only those stay ticked to try again</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.39/Claudster-2.0.39.zip" type="application/octet-stream"
+        sparkle:edSignature="zNhBTR3i6w0+XYD8VjWRH4hrheRscwDp1xODVJPiOdfzbvWCp1yJMpdZK334Xp2u6JQ88xEt0XoLgRqlFk7iAA==" length="15772839"/>
+    </item>
+    <item>
       <title>Claudster 2.0.38</title>
       <pubDate>Mon, 14 Dec 2026 13:21:44 GMT</pubDate>
       <sparkle:version>202612140819</sparkle:version>
