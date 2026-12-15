@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.43</title>
+      <pubDate>Tue, 15 Dec 2026 16:17:01 GMT</pubDate>
+      <sparkle:version>202612151113</sparkle:version>
+      <sparkle:shortVersionString>2.0.43</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.43</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.43</h3><ul><li>Talk on the Mac: press ⌘T or the waveform button beside the search bar to talk to your sessions, as on the iPhone. A clear request goes after a short countdown that anything you say or touch stops</li><li>A taller search bar in wide windows, easier to hit</li><li>Fixed two crashes from out-of-range project colours and Talk card numbers</li><li>A damaged delivery record is set aside instead of being overwritten, and a project move cut short is redone from the old copy</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.43/Claudster-2.0.43.zip" type="application/octet-stream"
+        sparkle:edSignature="nvuzGrn8MXVPiAz3rkZhCxx5moPf7XJNriLtq55HSNfbvQgYrChquLk+5MIEIPJMgdmmj/5JZgyQttPsi8doBA==" length="15847238"/>
+    </item>
+    <item>
       <title>Claudster 2.0.42</title>
       <pubDate>Tue, 15 Dec 2026 03:20:57 GMT</pubDate>
       <sparkle:version>202612142216</sparkle:version>
