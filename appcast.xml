@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.44</title>
+      <pubDate>Wed, 16 Dec 2026 15:57:01 GMT</pubDate>
+      <sparkle:version>202612161034</sparkle:version>
+      <sparkle:shortVersionString>2.0.44</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.44</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.44</h3><ul><li>Talk fills the window, as on the iPhone: large words, one big button to talk, pause, cancel or interrupt, and typing below it</li><li>Pausing Talk keeps what you had said: it waits in the text field, and what you say next is added to it</li><li>If the microphone isn&#x27;t allowed, Talk says so with a button that opens the right page of System Settings, and clicking the big button tries again</li><li>A clear request goes by itself after a 5-second countdown, with an X beside it to stop it; saying &quot;cancel&quot; stops it too and asks what to do</li><li>Talk keeps your past conversations: look back at them, copy a message or send it to a session</li><li>Talk can shrink to a glowing button while it keeps listening, or sit as a side panel beside your projects in a wide window</li><li>Three soft dots and a calm chime while Talk is thinking</li><li>Pictures are grouped by project and by the batch they were made in</li><li>Closing or cancelling Talk mid-sentence keeps what you had said, in the text field</li><li>Talk history keeps saving when storage is full, dropping the oldest conversations first</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.44/Claudster-2.0.44.zip" type="application/octet-stream"
+        sparkle:edSignature="78N1yIF3POyzHyA86txybMlOHijThg3vRWIUMMNjm4ZF1YSdStkq4z9PRo3zxbScvAyGbwGl2acugZ6TVPkMCg==" length="15858720"/>
+    </item>
+    <item>
       <title>Claudster 2.0.43</title>
       <pubDate>Tue, 15 Dec 2026 16:17:01 GMT</pubDate>
       <sparkle:version>202612151113</sparkle:version>
