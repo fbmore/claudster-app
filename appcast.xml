@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.48</title>
+      <pubDate>Thu, 17 Dec 2026 19:52:51 GMT</pubDate>
+      <sparkle:version>202612171449</sparkle:version>
+      <sparkle:shortVersionString>2.0.48</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.48</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.48</h3><ul><li>The iPhone&#x27;s Live Activity shows once, not once more every few minutes (on macOS 26 each copy sat in the menu bar)</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.48/Claudster-2.0.48.zip" type="application/octet-stream"
+        sparkle:edSignature="REbLqPI6ubREz3s83FrL92ZrHN3c+BG/Y/A3kjA4LI8UVYBcXe4hyDowt7pV6qfeMColUqXqdSf5WA0ETq41Bg==" length="18816400"/>
+    </item>
+    <item>
       <title>Claudster 2.0.47</title>
       <pubDate>Thu, 17 Dec 2026 17:39:38 GMT</pubDate>
       <sparkle:version>202612171235</sparkle:version>
