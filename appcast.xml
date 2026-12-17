@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.47</title>
+      <pubDate>Thu, 17 Dec 2026 17:39:38 GMT</pubDate>
+      <sparkle:version>202612171235</sparkle:version>
+      <sparkle:shortVersionString>2.0.47</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.47</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.47</h3><ul><li>Focus moves Claudster out of the way: when the dashboard covers the terminal on the same screen, it shrinks to the puck</li><li>Nicknames for projects in Settings, shown instead of the folder&#x27;s name everywhere, Talk included</li><li>Talk&#x27;s Words in Settings: words dictation often gets wrong, written the right way and listened out for</li><li>Find pictures in a session&#x27;s history by what they show; ones nobody named are described on this Mac</li><li>Talk finds older pictures by what you ask about, not only the newest</li><li>Enter sends Talk&#x27;s message from anywhere in Talk, not only the typing field</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.47/Claudster-2.0.47.zip" type="application/octet-stream"
+        sparkle:edSignature="JWb1Ro7lchL/foKqKMm7qheYKJcuYQKNJ+iOoUvTNFkGF1vkdeKk8ityrnxoFQ5d8kyAnhRTFQnXgmcU68K4DQ==" length="18816031"/>
+    </item>
+    <item>
       <title>Claudster 2.0.46</title>
       <pubDate>Thu, 17 Dec 2026 16:18:20 GMT</pubDate>
       <sparkle:version>202612171114</sparkle:version>
