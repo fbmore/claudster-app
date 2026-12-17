@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.49</title>
+      <pubDate>Thu, 17 Dec 2026 21:54:49 GMT</pubDate>
+      <sparkle:version>202612171651</sparkle:version>
+      <sparkle:shortVersionString>2.0.49</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.49</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.49</h3><ul><li>Talk shows when it isn&#x27;t listening yet: after a question the light stays grey, with a small arc going round the microphone, until it really hears you</li><li>Minimized, Talk turns the puck into its orb, with the light that follows your voice, also while you dictate into a reply</li><li>With Talk on, sending the dashboard to the Dock leaves the puck out, so you can still see it listening</li><li>A yes or a no said to Talk gets a check beside it at once</li><li>The first answer after Talk opens is read in the chosen voice, not Apple&#x27;s</li><li>Minimized Talk&#x27;s minus turns into a plus that brings it back full size</li><li>A wider search bar, with smaller layout and Talk buttons beside it</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.49/Claudster-2.0.49.zip" type="application/octet-stream"
+        sparkle:edSignature="QFdWKC7ddvuN5IZo9r4y1ZL6oCkKLCci6u8AR9CaLdm3CR/hDUvM6HpGAwmsZs1P/N2UqO7y/lDlLwUmNtNaAA==" length="18875471"/>
+    </item>
+    <item>
       <title>Claudster 2.0.48</title>
       <pubDate>Thu, 17 Dec 2026 19:52:51 GMT</pubDate>
       <sparkle:version>202612171449</sparkle:version>
