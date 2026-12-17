@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.45</title>
+      <pubDate>Thu, 17 Dec 2026 04:33:21 GMT</pubDate>
+      <sparkle:version>202612162328</sparkle:version>
+      <sparkle:shortVersionString>2.0.45</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.45</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.45</h3><ul><li>Talk reads answers in the same voices as the iPhone, Easton by default (Apple silicon)</li><li>Talk shows your sessions as rows, as on the iPhone, to open from</li><li>A message waiting to go shows in full: Enter sends it, esc drops it</li><li>A setting for how long Talk waits through a pause before it takes your turn as finished, on Mac and iPhone</li><li>Give a project a name of its own, shown and spoken instead of the folder&#x27;s</li><li>Talk shows pictures from your sessions and the images Claude made, and you can ask about one or share it</li><li>Other coding tools besides Claude Code: Copilot, Cursor, Grok, Antigravity, OpenCode, Droid, Qwen, Devin, Kiro and Auggie, each off until you turn it on in Settings › Agents</li><li>A message to a session whose window has closed is offered to a new session instead of waiting</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.45/Claudster-2.0.45.zip" type="application/octet-stream"
+        sparkle:edSignature="sEG0vbVhELzmk6lqsnnwLYKowaLdzRBCcqTBqUBAwAcE474DJwd6aZZdnNwn27Tj+EjF+IWHWwKnNopJjI50Cg==" length="18514974"/>
+    </item>
+    <item>
       <title>Claudster 2.0.44</title>
       <pubDate>Wed, 16 Dec 2026 15:57:01 GMT</pubDate>
       <sparkle:version>202612161034</sparkle:version>
