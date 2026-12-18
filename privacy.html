@@ -29,8 +29,8 @@
   <div class="wrap">
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated December 13, 2026</p>
-    <p class="lead">Claudster runs on your Mac and, if you use it, on your iPhone or iPad, which talks only to your own Mac. It has no account and no analytics. Away from home the iPhone or iPad reaches your Mac through Claudster's relay, end-to-end encrypted, so the relay can't read what passes through it. Nothing it handles is sent to us, ever. The one record kept about you is a Claudster Pro purchase, if you make one, held by RevenueCat under an anonymous identifier.</p>
+    <p class="updated">Last updated December 18, 2026</p>
+    <p class="lead">Claudster runs on your Mac and, if you use it, on your iPhone or iPad, which talks only to your own Mac. It has no account and no analytics. Away from home the iPhone or iPad reaches your Mac through Claudster's relay, end-to-end encrypted, so the relay can't read what passes through it. Nothing it handles is sent to us, with one exception you choose: if you turn on the <a href="#connector">Claude connector</a>, Claudster's server keeps your projects' status headlines and what Claude queues for them, readable, so Claude can reach them. The one record kept about you is a Claudster Pro purchase, if you make one, held by RevenueCat under an anonymous identifier.</p>
 
     <div class="summary">
       <strong>In short</strong>
@@ -39,6 +39,7 @@
         <li>If you buy Claudster Pro in the iPhone or iPad app, RevenueCat keeps the purchase record under a random identifier, so Pro works and can be restored. No name, email or payment details.</li>
         <li>Everything Claudster reads and writes stays on your Mac, in your own project folders, and on your iPhone or iPad if you use the app, with one exception: if you use Talk, your Mac asks Claude through your own Claude Code (see <a href="#talk">Talk</a>). Local models you choose to set up in Settings › Local, and the optional voices for Talk on iPhone and iPad, are downloaded from their makers, described below.</li>
         <li>The dashboard is served by your Mac to your own devices. Other devices need your private link to read it.</li>
+        <li>The <a href="#connector">Claude connector</a> is off unless you turn it on. When it is on, Claudster's server keeps each project's status headline and what Claude queues for it until your Mac takes it. These are not end-to-end encrypted, unlike everything else.</li>
       </ul>
     </div>
 
@@ -96,6 +97,17 @@
     </ul>
     <p>Deleting the iPhone or iPad app removes its settings. iOS can keep an app's Keychain items after the app is deleted, so to remove the access key and any saved Mac password, use <strong>Forget Saved Mac Passwords</strong> and <strong>Disconnect</strong> in the app's Settings first.</p>
 
+    <h2 id="connector">The Claude connector</h2>
+    <p>The Claude connector lets you add Claudster to Claude (claude.ai › Settings › Connectors) so Claude, on your phone or the web, can tell you what each project is doing and queue a message for one. It is off until you turn it on in the Mac app's Settings › Claude connector. Unlike the relay, it is not end-to-end encrypted: Claude has to read the headlines and Claudster's server has to hold what Claude queues while your Mac is away, so both are readable on that server.</p>
+    <ul>
+      <li><strong>Where it runs.</strong> On Cloudflare Workers, run by us (FRANCESCO BERTOCCI, LLC). Your Mac gets its own connector address with a random identifier, and a secret only your Mac knows, so only your Mac can read or change what is kept there.</li>
+      <li><strong>What your Mac sends it.</strong> For each project on your board: the project's name, its session's label, its state (working, waiting, done and so on), the headline, the question it is asking you, the summary, up to four next steps, the branch, when it last changed and how many queued tasks are waiting. Each project is named by a key only your Mac can match back to a folder. Never folder paths, files, code, transcripts, screenshots or your prompts. The server keeps only the latest set and replaces it when the board changes.</li>
+      <li><strong>What Claude sends it.</strong> The messages Claude queues for a project at your request, up to four files with each, kept until your Mac takes them; your Mac puts them in that project's queue like a task you typed, and the server deletes them as soon as your Mac confirms. One your Mac can't place, such as for a project it doesn't have, is kept with the reason for Claude to tell you, then deleted after 7 days.</li>
+      <li><strong>Signing Claude in.</strong> Claude can connect only after you say yes on your Mac, which shows the same number as the sign-in page. The server keeps the name Claude gives for itself, when you allowed it, and the access it was given (a refresh token lasts up to 90 days). See and sign out the Claudes you allowed in Settings › Claude connector.</li>
+      <li><strong>What Claude does with it.</strong> What Claude reads through the connector goes to Anthropic as part of your conversation, under <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>. Claude can't run commands, read files or answer a session's question through the connector; it can only read the headlines and queue a message, which reaches the session the same way a task you queue from the dashboard does.</li>
+      <li><strong>Turning it off.</strong> Turning off the Claude connector empties the headlines on the server and signs out every Claude, so nothing more can be queued. Anything Claude queued that your Mac hadn't taken yet stays there until you turn the connector back on, when your Mac takes it. The server keeps no logs of what passes through it.</li>
+    </ul>
+
     <h2>Permissions it asks for</h2>
     <ul>
       <li><strong>Automation</strong> (Terminal, iTerm or System Events), to bring a session's terminal tab forward, to type the fixed line <em>"Process the queued Claudster items for this project."</em> when you choose Send now, and to label Terminal tabs if you turn that on. It also types a built-in command such as <code>/compact</code> when you pick one from a reply box, and, in a local chat, the message you send. It never types anything else.</li>
@@ -112,12 +124,12 @@
       <li>The app has no analytics, advertising or tracking identifiers.</li>
       <li>No crash reports or diagnostics sent anywhere.</li>
       <li>No accounts, names, email addresses or payment details. Apple handles payments for Claudster Pro.</li>
-      <li>No copy of your prompts, code, transcripts or screenshots leaves your devices because of Claudster, except what <a href="#talk">Talk</a> sends to Claude when you use it.</li>
+      <li>No copy of your prompts, code, transcripts or screenshots leaves your devices because of Claudster, except what <a href="#talk">Talk</a> sends to Claude when you use it, and the status headlines the <a href="#connector">Claude connector</a> keeps if you turn it on.</li>
     </ul>
 
     <h2>Other services</h2>
     <ul>
-      <li><strong>Claude Code</strong> is made by Anthropic and has its own terms and privacy policy. Claudster reads the files Claude Code keeps on your Mac and does not change what your sessions send to Anthropic. If you use <a href="#talk">Talk</a>, Claudster also asks Claude Code questions of its own, as described above.</li>
+      <li><strong>Claude Code</strong> is made by Anthropic and has its own terms and privacy policy. Claudster reads the files Claude Code keeps on your Mac and does not change what your sessions send to Anthropic. If you use <a href="#talk">Talk</a>, Claudster also asks Claude Code questions of its own, and if you add the <a href="#connector">Claude connector</a>, Claude reads your headlines through it, both as described above.</li>
       <li><strong>Codex</strong> is made by OpenAI and has its own terms and privacy policy. Claudster only adds its hooks and skill and reads what they report; it does not change what Codex sends to OpenAI.</li>
       <li><strong>RevenueCat</strong> checks and restores Claudster Pro purchases in the iPhone and iPad app, as described above. <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a> applies to that record.</li>
       <li><strong>GitHub</strong> hosts this website and the downloads. GitHub's privacy statement applies to visiting it.</li>
@@ -129,7 +141,7 @@
     </ul>
 
     <h2>Removing your data</h2>
-    <p>See <a href="support.html#uninstall">how to uninstall Claudster completely</a>. Removing the hooks in Settings › Agents (for Claude Code and for Codex) stops all new status files, and deleting the folders listed above removes everything Claudster stored.</p>
+    <p>See <a href="support.html#uninstall">how to uninstall Claudster completely</a>. Removing the hooks in Settings › Agents (for Claude Code and for Codex) stops all new status files, and deleting the folders listed above removes everything Claudster stored. Turn off the Claude connector before uninstalling to empty what its server keeps, or write to us and we'll delete your connector's data.</p>
 
     <h2>Children's privacy</h2>
     <p>Claudster is a tool for software developers and is not directed at children. It collects no personal information from anyone.</p>
