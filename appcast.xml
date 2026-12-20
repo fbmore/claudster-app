@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.51</title>
+      <pubDate>Sun, 20 Dec 2026 19:46:58 GMT</pubDate>
+      <sparkle:version>202612201444</sparkle:version>
+      <sparkle:shortVersionString>2.0.51</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.51</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.51</h3><ul><li>Claudster speaks Spanish, Italian, French, Portuguese and Brazilian Portuguese: the app, its settings and the dashboard follow your Mac&#x27;s language</li><li>Talk listens and answers in your language: pick one in Settings › General, or leave it on Automatic. Say &quot;speak Italian&quot; (or &quot;parla italiano&quot;, &quot;habla español&quot;…) to switch as you go</li><li>Pick the voice Talk uses for each language and hear it first. Apps can&#x27;t download Apple&#x27;s voices, so Settings shows where to get the Enhanced and Premium ones</li><li>Settings has a search field on every tab (⌘F): a result opens its tab and points to the setting</li><li>Sign-ins for the Claude connector also work from apps on this Mac, such as Claude Code; you still say yes on your Mac</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.51/Claudster-2.0.51.zip" type="application/octet-stream"
+        sparkle:edSignature="d6MIgF9i6z9Dk1i78OwNR4F3re6SKsr0KcBk0L2ZrbEiZBfFNdCyATVKvbLbMgEP/hTecMTOsMABpftPHvatCA==" length="19892720"/>
+    </item>
+    <item>
       <title>Claudster 2.0.50</title>
       <pubDate>Fri, 18 Dec 2026 18:31:20 GMT</pubDate>
       <sparkle:version>202612181327</sparkle:version>
