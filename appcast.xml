@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.53</title>
+      <pubDate>Mon, 21 Dec 2026 23:28:48 GMT</pubDate>
+      <sparkle:version>202612211825</sparkle:version>
+      <sparkle:shortVersionString>2.0.53</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.53</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.53</h3><ul><li>Talk&#x27;s big button now mutes only you, at once, and Talk keeps talking; click twice quickly to mute Talk&#x27;s voice too. A small stop button beside it stops an answer</li><li>A double press on your headphones mutes both you and Talk</li><li>Teach Talk how to say names: in Settings › Talk&#x27;s Words, add how a word sounds (AirDo sounds like &quot;air do&quot;). Only the voice changes; the word stays written as it is</li><li>Talk hears &quot;Claudster&quot; better, and puts right &quot;cluster&quot; and similar mishearings by itself</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.53/Claudster-2.0.53.zip" type="application/octet-stream"
+        sparkle:edSignature="hgf/YLtPOdsMKESBvxVq1U8pZkf63u3A6Vu7vaKc3DT4+QhywDiewgE+tSB++LyE7I5TflEZq8WVMD2dqFOyDA==" length="20001332"/>
+    </item>
+    <item>
       <title>Claudster 2.0.52</title>
       <pubDate>Mon, 21 Dec 2026 02:46:36 GMT</pubDate>
       <sparkle:version>202612202142</sparkle:version>
