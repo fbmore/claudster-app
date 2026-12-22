@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.55</title>
+      <pubDate>Tue, 22 Dec 2026 15:16:38 GMT</pubDate>
+      <sparkle:version>202612221013</sparkle:version>
+      <sparkle:shortVersionString>2.0.55</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.55</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.55</h3><ul><li>New: What You Need, a guide to getting your Mac ready to ship an app. It shows whether Xcode, the iPhone simulator and your Apple Developer account are in place, and what else some steps use</li><li>Each missing item has a button that opens the right page or runs the command in Terminal, where you can see it. Nothing is installed by itself</li><li>Open it from Settings › Agents, or from the welcome guide</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.55/Claudster-2.0.55.zip" type="application/octet-stream"
+        sparkle:edSignature="5Kczrw6uRt6l9FD8grPG7w8MsDmEbTp8gnyC0RaXdzM5WJvdAEGPbQEYDmw3mPRPJHJTQ8Vu4LVehy+7QH9QCg==" length="20726494"/>
+    </item>
+    <item>
       <title>Claudster 2.0.54</title>
       <pubDate>Tue, 22 Dec 2026 04:48:40 GMT</pubDate>
       <sparkle:version>202612212345</sparkle:version>
