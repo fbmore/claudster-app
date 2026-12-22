@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.54</title>
+      <pubDate>Tue, 22 Dec 2026 04:48:40 GMT</pubDate>
+      <sparkle:version>202612212345</sparkle:version>
+      <sparkle:shortVersionString>2.0.54</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.54</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.54</h3><ul><li>New: Memory. Tell Claudster once how you like to work, and every new Claude Code session knows it, in every project. Open it with the notebook button beside Talk</li><li>Memory can look through the notes Claude Code already keeps in your projects and suggest which belong everywhere. It uses your Claude plan, and nothing is kept until you say yes</li><li>See what Claude Code remembers about each project, find a note, and use it everywhere with one click</li><li>New: Ship an app, seven skills that guide Claude from building an iPhone, iPad or Mac app to submitting it to the App Store. Off until you turn it on in Settings › Agents. You need your own Apple Developer account</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.54/Claudster-2.0.54.zip" type="application/octet-stream"
+        sparkle:edSignature="c9RO1FGM91GjbFG2svPJhliZV2M8DtlXEOzb+KjTUi5f8pfupnweDsO4fxh/t8LltqpBR9p6ajjSFQdJOYLTCA==" length="20559907"/>
+    </item>
+    <item>
       <title>Claudster 2.0.53</title>
       <pubDate>Mon, 21 Dec 2026 23:28:48 GMT</pubDate>
       <sparkle:version>202612211825</sparkle:version>
