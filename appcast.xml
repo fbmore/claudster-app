@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.59</title>
+      <pubDate>Wed, 23 Dec 2026 19:56:07 GMT</pubDate>
+      <sparkle:version>202612231452</sparkle:version>
+      <sparkle:shortVersionString>2.0.59</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.59</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.59</h3><ul><li>Settings, buttons, switches and menus have the current macOS look again. Recent versions were drawn in the older style by mistake</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.59/Claudster-2.0.59.zip" type="application/octet-stream"
+        sparkle:edSignature="9tuUAtgqA1oudfICJDlk62iXMtyg344x8nTiu1qkbhm9lMHW6bh6TEEr5VHSMBBHZsplv7w0vjX2JuxnmB6UAA==" length="21168415"/>
+    </item>
+    <item>
       <title>Claudster 2.0.58</title>
       <pubDate>Wed, 23 Dec 2026 18:34:00 GMT</pubDate>
       <sparkle:version>202612231329</sparkle:version>
