@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.56</title>
+      <pubDate>Wed, 23 Dec 2026 01:12:23 GMT</pubDate>
+      <sparkle:version>202612222008</sparkle:version>
+      <sparkle:shortVersionString>2.0.56</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.56</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.56</h3><ul><li>New: screenshots and recordings can take a whole window, not only an area. Pick Window at the top of the picker and click one: it&#x27;s taken whole, even under other windows</li><li>New: plug an iPhone or iPad into your Mac with a cable and pick it at the top of the picker. Its screen shows live in a device frame, and Capture or Record attaches it to the task</li><li>Recordings of a device take your voice when a microphone is chosen, with a transcript for Claude, like screen recordings</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.56/Claudster-2.0.56.zip" type="application/octet-stream"
+        sparkle:edSignature="yr9N20m9hkQo3NZdsUg1U+bIhKlq8oFwFM9VnUVWOFJyP3bvq3NIOPYYUrj0BkApOX2ZQW2BKylelRJN8pemDQ==" length="20895985"/>
+    </item>
+    <item>
       <title>Claudster 2.0.55</title>
       <pubDate>Tue, 22 Dec 2026 15:16:38 GMT</pubDate>
       <sparkle:version>202612221013</sparkle:version>
