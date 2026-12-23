@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.57</title>
+      <pubDate>Wed, 23 Dec 2026 01:36:01 GMT</pubDate>
+      <sparkle:version>202612222032</sparkle:version>
+      <sparkle:shortVersionString>2.0.57</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.57</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.57</h3><ul><li>New: recording a plugged-in iPhone or iPad records its sound too, together with your voice when a microphone is chosen. The speaker button beside Record turns it off</li><li>Speech in what the device plays is written out for Claude, separately from what you say</li><li>Fixed: the times in a recording&#x27;s transcript no longer start early when there is silence before you speak</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.57/Claudster-2.0.57.zip" type="application/octet-stream"
+        sparkle:edSignature="fR81Ct0ihtwY44nDgCPUZLXY8o0dHWKmUPDlvtgK73RthzyFXeySr6wT0PAtFriAOVRR606l/ija3xf7SthsDA==" length="20974383"/>
+    </item>
+    <item>
       <title>Claudster 2.0.56</title>
       <pubDate>Wed, 23 Dec 2026 01:12:23 GMT</pubDate>
       <sparkle:version>202612222008</sparkle:version>
