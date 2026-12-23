@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.58</title>
+      <pubDate>Wed, 23 Dec 2026 18:34:00 GMT</pubDate>
+      <sparkle:version>202612231329</sparkle:version>
+      <sparkle:shortVersionString>2.0.58</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.58</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.58</h3><ul><li>Fixed: recording a plugged-in iPhone or iPad while it is using your AirPods left your voice out. The Mac&#x27;s own microphone now takes over, so the video has both your voice and the device&#x27;s sound</li><li>New: Ship an app has five more skills, for reviewing SwiftUI code, accessibility, web animation and writing What&#x27;s New notes. If you already use it, add them in Settings › Agents</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.58/Claudster-2.0.58.zip" type="application/octet-stream"
+        sparkle:edSignature="i3xHJJPxq6nn0XG4YlRhtbiyabD3EVrhImI3gpLpg2Gwaa4sLAoV8LVbp/xfdNKTpYSKQRpONY0tl0+bk1FkDg==" length="21167114"/>
+    </item>
+    <item>
       <title>Claudster 2.0.57</title>
       <pubDate>Wed, 23 Dec 2026 01:36:01 GMT</pubDate>
       <sparkle:version>202612222032</sparkle:version>
