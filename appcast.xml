@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.61</title>
+      <pubDate>Thu, 24 Dec 2026 21:13:02 GMT</pubDate>
+      <sparkle:version>202612241609</sparkle:version>
+      <sparkle:shortVersionString>2.0.61</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.61</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.61</h3><ul><li>New: &quot;Work carefully&quot; in Settings › Agents, off until you turn it on. Two skills for any project: Claude finds what causes a bug before fixing it, and runs the checks before saying the work is done. By Jesse Vincent, from Superpowers</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.61/Claudster-2.0.61.zip" type="application/octet-stream"
+        sparkle:edSignature="UHBljQSmleSRESyLtNwdgK5u/KgxLWpNV5iVQhhT0T+r7AYqXstz2SLxdQpetkCeTOK+7SCA63yvhwxZmLlJAA==" length="21311850"/>
+    </item>
+    <item>
       <title>Claudster 2.0.60</title>
       <pubDate>Thu, 24 Dec 2026 06:07:42 GMT</pubDate>
       <sparkle:version>202612240059</sparkle:version>
