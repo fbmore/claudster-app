@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.60</title>
+      <pubDate>Thu, 24 Dec 2026 06:07:42 GMT</pubDate>
+      <sparkle:version>202612240059</sparkle:version>
+      <sparkle:shortVersionString>2.0.60</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.60</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.60</h3><ul><li>New: sessions clean up after themselves (servers they started, scratch files, test data) and ask before touching anything they didn&#x27;t make</li><li>New: when a session&#x27;s work is finished it asks &quot;Close this session?&quot; Yes closes it and its window, and the conversation can still be resumed. If something new comes in first, it stays open</li><li>Fixed: words queued for a session stay in the queue until they have really been handed over, if its window doesn&#x27;t open or the typing fails</li><li>Fixed: one damaged entry in Claudster&#x27;s settings no longer resets the rest, and Claudster says so when it can&#x27;t save them</li><li>Fixed: turning off Claudster Images only removes its folder when nothing was added to it, and moves it to the Trash</li><li>Fixed: a phone that stops listening, or a very large attachment, no longer makes Claudster use more and more memory</li><li>Fixed: a recording no longer waits forever when the disk fills up, and several crashes from damaged files or very large numbers in Settings</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.60/Claudster-2.0.60.zip" type="application/octet-stream"
+        sparkle:edSignature="WmPuDO+YL1nF8/HWbxSeU+ESJDljbBsn8Amrkb3eyVdMsUgt6pazKF3THmqVEntT+sSMGSpSjg5xS2VHAQqVDg==" length="21273707"/>
+    </item>
+    <item>
       <title>Claudster 2.0.59</title>
       <pubDate>Wed, 23 Dec 2026 19:56:07 GMT</pubDate>
       <sparkle:version>202612231452</sparkle:version>
