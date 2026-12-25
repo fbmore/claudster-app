@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.62</title>
+      <pubDate>Fri, 25 Dec 2026 23:48:00 GMT</pubDate>
+      <sparkle:version>202612251840</sparkle:version>
+      <sparkle:shortVersionString>2.0.62</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.62</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.62</h3><ul><li>New: &quot;No slop&quot; in Settings › Agents, off until you turn it on. Ten rules Claude follows when it builds an interface: plain words, no extra text, no nested modals and more. To clean up an older project, type /no-slop in its session: it lists what to fix and asks before changing anything</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.62/Claudster-2.0.62.zip" type="application/octet-stream"
+        sparkle:edSignature="L9GlcYdQu4yDBem653UoXzng7/pIjBzgpZ1jvpvC386VIbSaIQEj7SUafOJaOUH1ebo86cOSHAn7lgCUynJOCg==" length="21320845"/>
+    </item>
+    <item>
       <title>Claudster 2.0.61</title>
       <pubDate>Thu, 24 Dec 2026 21:13:02 GMT</pubDate>
       <sparkle:version>202612241609</sparkle:version>
