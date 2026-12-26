@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.63</title>
+      <pubDate>Sat, 26 Dec 2026 02:18:33 GMT</pubDate>
+      <sparkle:version>202612252103</sparkle:version>
+      <sparkle:shortVersionString>2.0.63</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.63</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.63</h3><ul><li>Fixed: Focus could stay greyed out for a session started while the Mac was very busy. Claudster now finds its terminal at once, and looks again while the session works if it was missed</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.63/Claudster-2.0.63.zip" type="application/octet-stream"
+        sparkle:edSignature="6BoGYBZgesxFJ/++lcOYecwft+2r/0gw3g8MirpS5jCZPW0C2a9x0w60Zd1pCIcrUK0VF+k694e3ryi459nhDQ==" length="21318610"/>
+    </item>
+    <item>
       <title>Claudster 2.0.62</title>
       <pubDate>Fri, 25 Dec 2026 23:48:00 GMT</pubDate>
       <sparkle:version>202612251840</sparkle:version>
