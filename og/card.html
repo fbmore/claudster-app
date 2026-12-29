@@ -1,0 +1,34 @@
+<!doctype html>
+<!-- The link previews' design, 1200×630. build.py fills it in from each page and photographs it. -->
+<html lang="en"><head><meta charset="utf-8"><style>
+  * { box-sizing: border-box; margin: 0; }
+  html { -webkit-font-smoothing: antialiased; }
+  body { width: 1200px; height: 630px; overflow: hidden; position: relative; background: #efe4d8; color: #2e211a;
+    font-family: -apple-system, "SF Pro Text", system-ui, sans-serif; }
+  .glow { position: absolute; right: -140px; top: -60px; width: 860px; height: 860px; border-radius: 50%;
+    background: radial-gradient(circle, rgb(201 98 47 / .38), rgb(201 98 47 / 0) 68%); }
+  .text { position: absolute; z-index: 1; left: 64px; top: 60px; bottom: 60px; width: 560px; display: flex; flex-direction: column;
+    justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 14px; font: 700 32px ui-rounded, system-ui; }
+  .brand img { width: 52px; height: 52px; }
+  h1 { font: 700 60px/1.06 ui-rounded, system-ui; letter-spacing: -1.4px; text-wrap: balance; }
+  .sub { margin-top: 22px; font-size: 27px; line-height: 1.38; color: #6b5548; text-wrap: pretty; }
+  .foot { font-size: 25px; font-weight: 600; color: #a34a1c; }
+  /* The dashboard itself, large enough for the question to be read in a feed. */
+  .shot { position: absolute; left: 596px; top: 18px; width: 620px; }
+  /* The mascot's own backdrop fades into the paper instead of ending in a box. */
+  .mascot { position: absolute; right: 0; top: 0; width: 630px; height: 630px;
+    mask-image: linear-gradient(to right, transparent, #000 22%); }
+  body.page { background: #ece7df; }
+  body.home .mascot, body:not(.home) .shot, body:not(.home) .glow { display: none; }
+</style></head>
+<body class="{{kind}}">
+  <div class="glow"></div>
+  <div class="text">
+    <div class="brand"><img src="../assets/icon-256.png" alt="">Claudster</div>
+    <div><h1>{{title}}</h1><p class="sub">{{sub}}</p></div>
+    <div class="foot">{{foot}}</div>
+  </div>
+  <img class="shot" src="../media/mac-expanded.webp" alt="">
+  <img class="mascot" src="../assets/mascot-awake.jpg" alt="">
+</body></html>
