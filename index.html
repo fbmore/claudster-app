@@ -362,6 +362,9 @@
 
   footer { padding: 40px 0 56px; border-top: 1px solid var(--hairline); color: var(--ink-faint); font-size: 14px; }
   footer p + p { margin-top: 8px; }
+  footer .listed { display: block; width: fit-content; margin-top: 24px; }
+  footer .listed img { display: block; }
+  footer .listed:focus-visible { outline: 2px solid var(--clay); outline-offset: 3px; border-radius: 12px; }
   .text-link { color: var(--ink-soft); text-underline-offset: 3px; }
 
   @media (max-width: 860px) {
@@ -573,6 +576,9 @@
   <div class="wrap">
     <p>Made by Francesco Bertocci · © <span id="year">2026</span> FRANCESCO BERTOCCI, LLC · <a class="text-link" href="support.html">Support</a> · <a class="text-link" href="privacy.html">Privacy</a> · <a class="text-link" href="terms.html">Terms</a> · <a class="text-link" href="mailto:fbmore+claudster@gmail.com">fbmore+claudster@gmail.com</a></p>
     <p>Claudster is an independent project and is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Code are trademarks of Anthropic, PBC. Codex is made by OpenAI, which is not affiliated with Claudster either.</p>
+    <a class="listed" href="https://macgrove.app">
+      <img src="https://macgrove.app/badge/macgrove.svg" alt="Listed on MacGrove" width="224" height="58" loading="lazy">
+    </a>
   </div>
 </footer>
 
