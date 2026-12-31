@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.64</title>
+      <pubDate>Thu, 31 Dec 2026 16:24:48 GMT</pubDate>
+      <sparkle:version>202612311119</sparkle:version>
+      <sparkle:shortVersionString>2.0.64</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.64</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.64</h3><ul><li>New: &quot;Notch glow&quot; in Settings › General, off until you turn it on. A soft light around the notch pulses orange when a session needs you and red when one fails. It shows on every display, over full-screen apps too, and goes out once nothing is waiting</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.64/Claudster-2.0.64.zip" type="application/octet-stream"
+        sparkle:edSignature="Bl01dX8/FejYTs+ASbBU68pggEAd6SYI25X00cKpK8qM6psqxP947Hh3NfdDuhPkppp5UYjyuvB3qlei+bEYBg==" length="21347200"/>
+    </item>
+    <item>
       <title>Claudster 2.0.63</title>
       <pubDate>Sat, 26 Dec 2026 02:18:33 GMT</pubDate>
       <sparkle:version>202612252103</sparkle:version>
