@@ -6,6 +6,17 @@
     <description>Updates for Claudster for Mac.</description>
     <language>en</language>
     <item>
+      <title>Claudster 2.0.65</title>
+      <pubDate>Fri, 01 Jan 2027 18:41:14 GMT</pubDate>
+      <sparkle:version>202701011336</sparkle:version>
+      <sparkle:shortVersionString>2.0.65</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/claudster-app/releases/tag/v2.0.65</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 2.0.65</h3><ul><li>New: Ponytail joins &quot;Work carefully&quot; in Settings › Agents. It has Claude make the smallest change that fully does the job. If you already have Work carefully on, click Add These Skills to get it; type /ponytail off in a session to stop it. By DietrichGebert</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/claudster-app/releases/download/v2.0.65/Claudster-2.0.65.zip" type="application/octet-stream"
+        sparkle:edSignature="YuLYpt/AAssb71gpoU8FMvYZJ0pFvoyzWuN/Jbdm/kAFB96H12QBGdXvDrYGcjwVa6pzygChFUx+lC+xhFwTAg==" length="21352869"/>
+    </item>
+    <item>
       <title>Claudster 2.0.64</title>
       <pubDate>Thu, 31 Dec 2026 16:24:48 GMT</pubDate>
       <sparkle:version>202612311119</sparkle:version>
